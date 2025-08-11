@@ -20,3 +20,7 @@ A Streamlit dashboard that connects to Snowflake via Snowpark and visualizes cos
 git clone https://github.com/Tan/snowflake-cost-optimizer.git
 cd snowflake-cost-optimizer
 pip install -r requirements.txt
+
+## Usage
+streamlit run cost_optimizer_for_snowflake.py
+
